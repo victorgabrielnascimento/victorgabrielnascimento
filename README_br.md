@@ -8,7 +8,7 @@
 
 ##
 <div align="center">
-  <p>Sou um Engenheiro de Software Full-stack brasileiro de 22 anos, com mais de 2 anos de experiência dedicados ao desenvolvimento de soluções robustas e à criação de experiências digitais intuitivas. Minha expertise se estende à intersecção de design impactante, arquitetura de código otimizada e modelagem 3D, sempre buscando inovar e entregar valor tangível. Ao longo da minha carreira, liderei a prototipagem de alta fidelidade e a construção de bibliotecas de componentes reutilizáveis (Svelte, NestJS), além de desenvolver sistemas de automação full-stack, dashboards em tempo real e jogos educacionais gamificados que resultaram em co-autoria de um artigo científico.</p>
+  <p>Sou um Engenheiro de Software Full-stack brasileiro de 24 anos, com mais de 4 anos de experiência dedicados ao desenvolvimento de soluções robustas e à criação de experiências digitais intuitivas. Minha expertise se estende à intersecção de design impactante, arquitetura de código otimizada e modelagem 3D, sempre buscando inovar e entregar valor tangível. Ao longo da minha carreira, liderei a prototipagem de alta fidelidade e a construção de bibliotecas de componentes reutilizáveis (Svelte, NestJS), além de desenvolver sistemas de automação full-stack, dashboards em tempo real e jogos educacionais gamificados que resultaram em co-autoria de um artigo científico.</p>
 </div>
  <br>
 
